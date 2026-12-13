@@ -34,8 +34,10 @@ Cada finestra té un carrussel. La PRIMERA foto de la llista
   5) RUTA PERSONALITZADA    → fotos v3   (1a: v3-5)
         ordre: v3-5, v3-4, v3-1, v3-2, v3-3
 
-  6) TOUR PESCA             → fotos v6   (1a: v6-2)
-        ordre: v6-2 … v6-10  (11 fotos)
+  6) TOUR PESCA             → fotos v6   (1a: v6-11)
+        ordre: v6-11, v6-12, v6-13, v6-14 (les noves),
+               v6-3, v6-4, v6-2, v6-5, v6-7, v6-8, v6-9, v6-10
+        (12 fotos; la v6-6 s'ha retirat)
 
 NOTA: el número del grup de fotos (v1..v6) NO coincideix amb
 la posició a la pàgina. Ex.: la finestra 3 (Tour Compartit)
