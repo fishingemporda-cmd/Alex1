@@ -35,9 +35,9 @@ Cada finestra té un carrussel. La PRIMERA foto de la llista
         ordre: v3-5, v3-4, v3-1, v3-2, v3-3
 
   6) TOUR PESCA             → fotos v6   (1a: v6-11)
-        ordre: v6-11, v6-12, v6-13, v6-14 (les noves),
+        ordre: v6-11, v6-13, v6-14 (les noves),
                v6-3, v6-4, v6-2, v6-5, v6-7, v6-8, v6-9, v6-10
-        (12 fotos; la v6-6 s'ha retirat)
+        (11 fotos; s'han retirat la v6-6 i la v6-12)
 
 NOTA: el número del grup de fotos (v1..v6) NO coincideix amb
 la posició a la pàgina. Ex.: la finestra 3 (Tour Compartit)
